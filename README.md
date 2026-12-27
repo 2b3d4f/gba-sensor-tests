@@ -107,5 +107,5 @@ Not covered: the e-Reader, Game Boy Player rumble, and setting the clock
 
 Font glyphs: font8x8 by Daniel Hepper, public domain
 (https://github.com/dhepper/font8x8). Hardware behaviour was checked against
-the mGBA source code. Everything else here is released under CC0; use it
-however you like.
+the mGBA source code. Everything else here is released under CC0 (see
+`LICENSE`); use it however you like.

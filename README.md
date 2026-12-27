@@ -4,6 +4,9 @@ Five small homebrew ROMs that exercise the extra hardware found in special
 Game Boy Advance cartridges. They are written from scratch, contain no data
 from any commercial ROM, and are meant for emulators only.
 
+Prebuilt ROMs are on the
+[Releases page](https://github.com/2b3d4f/gba-sensor-tests/releases/latest).
+
 | ROM | Hardware | Where it lives | Game code |
 |---|---|---|---|
 | `rtc_test.gba` | Real-time clock (S-3511) | GPIO port | `AXPE` |
